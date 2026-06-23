@@ -1,0 +1,15 @@
+numpy>=2.0.0
+pandas>=2.0.0
+azure-ai-ml<2,>=1.24
+azure-identity<2,>=1.19
+joblib<2,>=1.4
+python-dotenv<2,>=1.0
+uvicorn
+scikit-learn>=1.5.0
+
+[dev]
+pytest>=8.0.0
+black>=24.0.0
+isort>=5.0.0
+jupyter>=1.0.0
+ipykernel>=6.0.0
